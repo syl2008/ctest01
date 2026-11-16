@@ -13,7 +13,7 @@ int main(void){
     int csh1 = max(a,b);
     printf("%d\n",csh1);//普通调用
 
-    int csh2 = max(a,b) + max(b,c);
+    int csh2 = sum(max(a,b),max(b,c));
     printf("%d\n",csh2);//函数嵌套调用
 
     int csh3 = get_num(a,b,c);
