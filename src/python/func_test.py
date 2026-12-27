@@ -9,7 +9,7 @@ def max_of(lst):
     for number in lst:
       if number > max_value:
         max_value = number
-    return max_value
+    return max_value#此处如果不写return则返回None
 
 a = 5;b = 10
 n = int(input("Enter n : "))
